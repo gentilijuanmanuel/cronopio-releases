@@ -7,6 +7,17 @@
     <language>en</language>
     <!-- New releases go below this line, newest first. -->
     <item>
+      <title>Cronopio 1.4.1</title>
+      <pubDate>Thu, 17 Dec 2026 18:06:28 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A first update through Check for Updates…, to make sure updates reach every copy. Nothing else changes.
+]]></description>
+      <enclosure url="https://github.com/gentilijuanmanuel/cronopio-releases/releases/download/v1.4.1/Cronopio-1.4.1.dmg" type="application/octet-stream" sparkle:edSignature="H4HBWdgd8SsTehxOgrPtvWCcxNh3Gej6uOKLUEQblR5SkIM53IR9P1jvuCaNkn63VuJaNHS8VHUnu4OsmT2jCQ==" length="20542845" />
+    </item>
+    <item>
       <title>Cronopio 1.4.0</title>
       <pubDate>Thu, 17 Dec 2026 17:51:12 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
