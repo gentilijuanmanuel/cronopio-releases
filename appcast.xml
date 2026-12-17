@@ -6,5 +6,21 @@
     <description>Updates for Cronopio.</description>
     <language>en</language>
     <!-- New releases go below this line, newest first. -->
+    <item>
+      <title>Cronopio 1.4.0</title>
+      <pubDate>Thu, 17 Dec 2026 17:51:12 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+The first public version of Cronopio.
+
+- Write articles with their outline and the resources behind it side by side.
+- Bring in your reading from Readwise and see what relates to the paragraph you are writing.
+
+Requires macOS 26 or later.
+]]></description>
+      <enclosure url="https://github.com/gentilijuanmanuel/cronopio-releases/releases/download/v1.4.0/Cronopio-1.4.0.dmg" type="application/octet-stream" sparkle:edSignature="1T57D0HLcAtyq7fn3O4LsEkB+kr1yWGO74zMoPKHjMmHfwRs/qJojrkqpGrogj0JMNKuRUy9OhFDFhyCziCcCA==" length="20542843" />
+    </item>
   </channel>
 </rss>
