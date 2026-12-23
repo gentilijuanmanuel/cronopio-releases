@@ -7,6 +7,26 @@
     <language>en</language>
     <!-- New releases go below this line, newest first. -->
     <item>
+      <title>Cronopio 1.5.0</title>
+      <pubDate>Wed, 23 Dec 2026 20:16:10 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+A new look for the moments around your writing, and Settings.
+
+- A welcome on first launch: what Cronopio is, Readwise as an option, and your first article.
+- Settings (⌘,, or the gear at the bottom of the window): sounds, appearance, Readwise, the reading model and your account.
+- The reading model's one-time download shows its real progress, in megabytes.
+- Related passages type themselves in, and Attach shows where each one goes in your outline.
+- Waiting and empty places speak the app's language: a cursor that types, and a blank sheet.
+- Typewriter sounds in the welcome and when a long task is done. You can turn them off in Settings.
+- A new icon, in the colour of the page.
+- Link previews read less of each page, and the reading model downloads from a fixed version.
+]]></description>
+      <enclosure url="https://github.com/gentilijuanmanuel/cronopio-releases/releases/download/v1.5.0/Cronopio-1.5.0.dmg" type="application/octet-stream" sparkle:edSignature="r1G7Q+ME1uN+oOloCtKcspiQuHAenzC6G9hfWkLPxFspuh6SCMMsq9gdCSbzIj1fliOXtB1UFGXCxrPjpsOBBw==" length="20857450" />
+    </item>
+    <item>
       <title>Cronopio 1.4.1</title>
       <pubDate>Thu, 17 Dec 2026 18:06:28 +0000</pubDate>
       <sparkle:version>3</sparkle:version>
