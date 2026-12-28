@@ -7,6 +7,26 @@
     <language>en</language>
     <!-- New releases go below this line, newest first. -->
     <item>
+      <title>Cronopio 1.6.0</title>
+      <pubDate>Mon, 28 Dec 2026 19:49:57 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+Discover: a map of what you have read, to find what to write about. And a way to read what you write.
+
+- Discover (⇧⌘D) shows the topics in your Readwise highlights, and the books and articles they come from, as a graph you can move through. It grows with each sync.
+- It suggests what to write about: topics that are growing, that cross many sources, or that are in no outline yet.
+- Add a highlight to an article's outline from Discover, or start a new article with it.
+- Rename, merge or hide topics. With an account, they are the same on all your Macs.
+- Reading mode (⇧⌘E, or the book over the draft): your article without its Markdown, with no way to change it by accident, and a line that shows how far you are.
+- Related content shows only what is close to your passage, and you can look in the whole library, in books or articles, or in a single source.
+- Your favorites in Readwise have a gold star.
+- Long articles open without freezing the window.
+]]></description>
+      <enclosure url="https://github.com/gentilijuanmanuel/cronopio-releases/releases/download/v1.6.0/Cronopio-1.6.0.dmg" type="application/octet-stream" sparkle:edSignature="iuUSpEt1xbXiYtTrKUUcrqOWDMDAFKhCU6FGoI4XyA0wE0Xu5RhtSuc2N9DIXGldBYmvtQeW2P2DD3x7Fu8QBA==" length="22813125" />
+    </item>
+    <item>
       <title>Cronopio 1.5.0</title>
       <pubDate>Wed, 23 Dec 2026 20:16:10 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
