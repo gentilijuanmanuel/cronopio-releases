@@ -7,6 +7,23 @@
     <language>en</language>
     <!-- New releases go below this line, newest first. -->
     <item>
+      <title>Cronopio 1.7.0</title>
+      <pubDate>Tue, 29 Dec 2026 16:58:59 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+Projects: keep together the articles that make up something larger, such as a novel, an investigation, or a text and its translation.
+
+- Make a project (⇧⌘N) and drag articles into it, in the order you want. The "+" on a project starts a new article inside it.
+- An article is in one project or in none, and ⌘N still starts one on its own.
+- Deleting a project asks whether to keep its articles or delete them too.
+- With an account, your projects are the same on all your Macs.
+- Discover's graph comes to rest sooner, and the app no longer keeps drawing in the background.
+]]></description>
+      <enclosure url="https://github.com/gentilijuanmanuel/cronopio-releases/releases/download/v1.7.0/Cronopio-1.7.0.dmg" type="application/octet-stream" sparkle:edSignature="REtgw+9/368hu1a74d+yY+bzhIzU+RSI0EQuuM6km62GnqL6c0Ik0pq9n7rwUZf2TWdQvh1JLFiRleaxml7CAw==" length="23135931" />
+    </item>
+    <item>
       <title>Cronopio 1.6.0</title>
       <pubDate>Mon, 28 Dec 2026 19:49:57 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
